@@ -35,6 +35,6 @@ El angulo suministrado por el Wiimote&trade; es limitado, causando que durante l
  [[Image:control.png|Control del juego]] [[Image:photo.jpg|Tablero de juego instalado]] 
 Descarga
 ==
- 
+ Descarga el código fuente desde la [Forja de Guadalinex](http://forja.guadalinex.org/repositorio/projects/tuzbolin). 
 
  
