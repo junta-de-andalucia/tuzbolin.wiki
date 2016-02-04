@@ -32,7 +32,11 @@ Los jugadores controlan las barras del futbolín con movimientos naturales, usan
  
 El angulo suministrado por el Wiimote&trade; es limitado, causando que durante los movimientos naturales del juego se perdiera el contacto con los emisores de infrarrojos, de manera que los receptores se fijaron en una posicion dándoles una orientación adecuada. De ésta manera, aunque los movimientos registrados no se correspondan directamente con los movimientos de una partida de futbolín, el juego no deja de recibir información y de generar una respuesta fluida.
 
- [[Image:control.png|Control del juego]] [[Image:photo.jpg|Tablero de juego instalado]] 
+
+![Control del juego](https://raw.githubusercontent.com/junta-de-andalucia/tuzbolin/master/images/control.png)
+![Tablero del juego instalado](https://raw.githubusercontent.com/junta-de-andalucia/tuzbolin/master/images/photo.png)
+
+
 Descarga
 ==
  Descarga el código fuente desde la [Forja de Guadalinex](http://forja.guadalinex.org/repositorio/projects/tuzbolin). 
