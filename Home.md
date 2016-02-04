@@ -9,8 +9,8 @@ Acerca del proyecto
 ==
  
 Tuzbolin es un futbolín virtual en el que los jugadores controlan equipos formado por pingüinos Andatuz, la mascota de Guadalinex usando un controlador inalámbrico, en competiciones uno contra uno, en las que el vencedor es el primero que consiga un numero a definir de tantos o el que más haya anotado antes de que termine un contador de tiempo.
+![Pantalla del juego](https://raw.githubusercontent.com/junta-de-andalucia/tuzbolin/master/images/scr.png)
 
- [[Image:scr.png|Pantalla del juego]] 
 El proyecto tiene como objetivo crear un juego que pueda usarse en muestras, de manera que sea sencillo que un número de jugadores participen, tanto del juego, como del espectáculo.
 
  
