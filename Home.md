@@ -34,7 +34,7 @@ El angulo suministrado por el Wiimote&trade; es limitado, causando que durante l
 
 
 ![Control del juego](https://raw.githubusercontent.com/junta-de-andalucia/tuzbolin/master/images/control.png)
-![Tablero del juego instalado](https://raw.githubusercontent.com/junta-de-andalucia/tuzbolin/master/images/photo.png)
+![Tablero del juego instalado](https://raw.githubusercontent.com/junta-de-andalucia/tuzbolin/master/images/photo.jpg)
 
 
 Descarga
